@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Seed signing keystore (if configured)
         run: |
@@ -35,7 +35,7 @@ jobs:
 
       - name: Cache Android SDK (API 21)
         id: cache-android-sdk
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ${{ runner.temp }}/android-sdk
           key: ${{ runner.os }}-android-sdk-21-25.0.0-v1
@@ -49,7 +49,7 @@ jobs:
           "$SDKMANAGER" --sdk_root="${{ runner.temp }}/android-sdk" "platforms;android-21" "build-tools;25.0.0"
 
       - name: Set up JDK 8
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           java-version: '8'
           distribution: 'temurin'
@@ -83,7 +83,7 @@ jobs:
           echo "apk-path=$APK" >> "$GITHUB_ENV"
 
       - name: Upload Debug APK artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: neoticasetup-debug
           path: ${{ env.apk-path }}
