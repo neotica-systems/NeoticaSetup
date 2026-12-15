@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neotica_bg">#0B0B18</color>
+    <color name="neotica_surface">#16162E</color>
+    <color name="neotica_indigo">#292653</color>
+    <color name="neotica_border">#36366B</color>
+    <color name="neotica_periwinkle">#788ACC</color>
+    <color name="neotica_periwinkle_pressed">#5E6FB0</color>
+    <color name="neotica_periwinkle_hi">#A4B6FF</color>
+    <color name="neotica_text_primary">#F8F9FF</color>
+    <color name="neotica_text_secondary">#9FA9D1</color>
+    <color name="neotica_text_muted">#6D77A3</color>
+    <color name="neotica_error_bg">#3B1927</color>
+    <color name="neotica_error_text">#FF9EB5</color>
+    <color name="neotica_success_bg">#16342B</color>
+    <color name="neotica_success_text">#8CF2C9</color>
+</resources>

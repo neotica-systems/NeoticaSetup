@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeoticaOS Setup</string>
+    <string name="perm_read_account_label">Read Neotica Account</string>
+    <string name="perm_read_account_desc">Allows Neotica ecosystem apps to read the signed-in NeoticaOS account session.</string>
+
+    <!-- Step 1: Welcome -->
+    <string name="welcome_title">Welcome to NeoticaOS</string>
+    <string name="welcome_subtitle">Retro Android reimagined for the Neotica Ecosystem.</string>
+    <string name="welcome_systems_credit">Engineered by Neotica Systems</string>
+    <string name="welcome_cta">Get Started</string>
+
+    <!-- Step 2: Neotica Account Login -->
+    <string name="login_title">Sign in with Neotica</string>
+    <string name="login_subtitle">Connect your Neotica account for HoloMarket, Neoverse, and the Neotica ecosystem.</string>
+    <string name="login_username_label">Username</string>
+    <string name="login_username_hint">Enter your username</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_password_hint">Enter your password</string>
+    <string name="login_show_password">Show</string>
+    <string name="login_hide_password">Hide</string>
+    <string name="login_submit">Sign In</string>
+    <string name="login_signing_in">Signing in...</string>
+    <string name="login_skip">Skip for now</string>
+    <string name="login_back">Back</string>
+    <string name="login_error_username">Please enter your Neotica username.</string>
+    <string name="login_error_password">Please enter your password.</string>
+    <string name="login_error_unconfigured">Neotica Auth server is not configured in this build. Tap Skip to continue.</string>
+    <string name="login_error_parse">Could not parse server response.</string>
+    <string name="login_error_no_token">Sign-in failed: missing session token.</string>
+    <string name="login_error_network">Unable to reach Neotica Auth. Check your connection or tap Skip.</string>
+
+    <!-- Step 3: All Set -->
+    <string name="finish_title_signed_in">Welcome, %1$s</string>
+    <string name="finish_title_guest">You\'re all set</string>
+    <string name="finish_subtitle_signed_in">Your Neotica account is connected and ready.</string>
+    <string name="finish_subtitle_guest">You can sign in anytime inside HoloMarket or Neoverse.</string>
+    <string name="finish_item_os">NeoticaOS system configured</string>
+    <string name="finish_item_apps">HoloMarket &amp; Neoverse pre-installed</string>
+    <string name="finish_item_sideload">Third-party app installs enabled</string>
+    <string name="finish_cta">Enter NeoticaOS</string>
+</resources>
